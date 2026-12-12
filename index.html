@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cotillón Multifest | Todo para tu fiesta</title>
+<meta name="description" content="Cotillón Multifest: artículos para cumpleaños, fiestas, repostería, papelería y mucho más.">
+<style>
+:root{--purple:#7138c8;--pink:#ff4fa0;--orange:#ff9b36;--teal:#24bfc0;--ink:#28223b;--muted:#716b7e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:#fffafd;overflow-x:hidden}
+header{position:relative;z-index:2;background:#ffffffdf;backdrop-filter:blur(12px);border-bottom:1px solid #f0e8f7}
+.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;letter-spacing:-.6px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--pink),var(--purple));display:grid;place-items:center;color:white;font-size:23px;box-shadow:0 8px 20px #a34bc544}
+nav{display:flex;gap:22px;font-size:14px;font-weight:700}nav a{color:var(--ink);text-decoration:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;background:var(--purple);color:white;text-decoration:none;border-radius:999px;padding:12px 19px;font-weight:800;box-shadow:0 8px 20px #7138c833}
+.hero{position:relative;isolation:isolate;min-height:560px;display:flex;align-items:center;background:radial-gradient(circle at 82% 22%,#ffe0f0 0,transparent 28%),radial-gradient(circle at 14% 85%,#d9fbf7 0,transparent 30%),linear-gradient(120deg,#fff7fc,#f7f2ff 58%,#fff8ee);overflow:hidden}
+.hero-inner{width:min(1120px,100%);margin:auto;padding:82px 22px 95px;position:relative;z-index:1}
+.eyebrow{display:inline-block;padding:8px 13px;border-radius:99px;background:#fff;color:var(--purple);font-size:12px;font-weight:900;letter-spacing:1.3px;text-transform:uppercase;box-shadow:0 5px 18px #38224a10}
+h1{font-size:clamp(42px,7vw,76px);line-height:.99;letter-spacing:-3.5px;max-width:680px;margin:22px 0 18px}h1 span{color:var(--purple)}
+.hero p{font-size:18px;line-height:1.65;color:var(--muted);max-width:510px;margin:0 0 28px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.secondary{border:1px solid #e6d9f3;background:#fff;color:var(--purple);text-decoration:none;border-radius:999px;padding:12px 19px;font-weight:800}
+.hero-note{margin-top:26px;font-size:13px;color:#837b8c}
+.balloon{position:absolute;z-index:0;width:70px;height:88px;border-radius:50% 50% 46% 46%;opacity:.8;filter:drop-shadow(12px 17px 12px #30204424);animation:float 9s ease-in-out infinite}
+.balloon:before{content:"";position:absolute;left:17%;top:12%;width:25%;height:44%;border-radius:50%;background:linear-gradient(90deg,#ffffffa8,transparent);transform:rotate(18deg)}
+.balloon:after{content:"";position:absolute;left:48%;top:100%;height:62px;border-left:1px solid #887c9b88;transform:rotate(3deg)}
+.b1{background:radial-gradient(circle at 30% 25%,#fff7,transparent 24%),linear-gradient(120deg,#ff83bd,#e62e8b);left:75%;top:12%;animation-delay:-2s}
+.b2{background:radial-gradient(circle at 30% 25%,#fff8,transparent 24%),linear-gradient(120deg,#b99aff,#7138c8);left:88%;top:47%;width:58px;height:75px;animation-delay:-5s}
+.b3{background:radial-gradient(circle at 30% 25%,#fff8,transparent 24%),linear-gradient(120deg,#8af0e6,#14aeb1);left:66%;top:63%;width:52px;height:68px;animation-delay:-1s}
+.b4{background:radial-gradient(circle at 30% 25%,#fff8,transparent 24%),linear-gradient(120deg,#ffd18b,#ff8b2c);left:94%;top:8%;width:48px;height:62px;animation-delay:-6s}
+.b5{background:radial-gradient(circle at 30% 25%,#fff8,transparent 24%),linear-gradient(120deg,#ffb4c8,#ff5787);left:57%;top:8%;width:44px;height:58px;animation-delay:-4s}
+@keyframes float{0%,100%{transform:translate3d(0,0,0) rotate(-7deg)}25%{transform:translate3d(18px,-28px,0) rotate(5deg)}50%{transform:translate3d(-12px,-52px,0) rotate(10deg)}75%{transform:translate3d(22px,-22px,0) rotate(-3deg)}}
+section{max-width:1120px;margin:auto;padding:72px 22px}.section-head{text-align:center;margin-bottom:32px}.kicker{color:var(--pink);font-weight:900;text-transform:uppercase;font-size:12px;letter-spacing:1.5px}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.5px;margin:9px 0}.section-head p{color:var(--muted);margin:0}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.cat{background:white;border:1px solid #f0e7f4;border-radius:22px;padding:23px 18px;box-shadow:0 10px 30px #42205208;transition:.25s}.cat:hover{transform:translateY(-5px);box-shadow:0 16px 35px #42205214}.cat-icon{width:54px;height:54px;border-radius:17px;display:grid;place-items:center;font-size:28px;background:#fff0f7;margin-bottom:15px}.cat:nth-child(2) .cat-icon{background:#f1eaff}.cat:nth-child(3) .cat-icon{background:#e8fbf8}.cat:nth-child(4) .cat-icon{background:#fff3e5}.cat h3{margin:0 0 7px;font-size:17px}.cat p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.feature{background:linear-gradient(120deg,#7138c8,#a64cc8);color:white;border-radius:30px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden}.feature h2{font-size:clamp(28px,4vw,42px);letter-spacing:-1px;margin:0 0 10px}.feature p{color:#f1e5ff;max-width:540px;line-height:1.6;margin:0}.feature .pill{background:white;color:var(--purple);box-shadow:none;white-space:nowrap}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.info{background:white;border:1px solid #f0e7f4;border-radius:22px;padding:25px}.info h3{margin:0 0 12px}.info p{color:var(--muted);line-height:1.7;margin:5px 0}.info a{color:var(--purple);font-weight:800;text-decoration:none}
+footer{background:#28223b;color:#fff;padding:32px 22px;text-align:center}footer p{margin:6px;color:#d7d0df;font-size:13px}
+@media(max-width:760px){nav{display:none}.hero{min-height:590px}.hero-inner{padding-top:65px}.balloon{transform:scale(.75)}.categories{grid-template-columns:repeat(2,1fr)}.feature{padding:30px;display:block}.feature .pill{margin-top:20px}.info-grid{grid-template-columns:1fr}h1{letter-spacing:-2px}}
+@media(prefers-reduced-motion:reduce){.balloon{animation:none}.cat{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="brand"><div class="logo">🎉</div> COTILLÓN <span style="color:#7138c8">MULTIFEST</span></div><nav><a href="#categorias">Categorías</a><a href="#local">Dónde estamos</a><a href="#contacto">Contacto</a></nav><a class="pill" href="#contacto">Consultar</a></div></header>
+<main>
+<div class="hero">
+<div class="balloon b1"></div><div class="balloon b2"></div><div class="balloon b3"></div><div class="balloon b4"></div><div class="balloon b5"></div>
+<div class="hero-inner"><span class="eyebrow">Todo para celebrar</span><h1>¡Tu fiesta merece algo <span>inolvidable!</span></h1><p>Encontrá en Cotillón Multifest todo lo que necesitás para llenar tus celebraciones de color, alegría y momentos especiales.</p><div class="hero-actions"><a class="pill" href="#categorias">Explorar categorías</a><a class="secondary" href="#local">Conocé el local</a></div><div class="hero-note">Cumpleaños · Repostería · Papelería · Fiestas y mucho más</div></div>
+</div>
+<section id="categorias"><div class="section-head"><div class="kicker">Prepará tu celebración</div><h2>Un mundo de fiesta te espera</h2><p>Explorá nuestros rubros y encontrá lo que estás buscando.</p></div>
+<div class="categories">
+<div class="cat"><div class="cat-icon">🎈</div><h3>Cotillón y cumpleaños</h3><p>Color y diversión para festejar cada momento.</p></div>
+<div class="cat"><div class="cat-icon">🧁</div><h3>Repostería</h3><p>Detalles y accesorios para tus creaciones dulces.</p></div>
+<div class="cat"><div class="cat-icon">✂️</div><h3>Papelería</h3><p>Artículos para decorar, crear y personalizar.</p></div>
+<div class="cat"><div class="cat-icon">🎓</div><h3>Egresados</h3><p>Ideas y artículos para celebrar grandes logros.</p></div>
+<div class="cat"><div class="cat-icon">🎄</div><h3>Navidad y Año Nuevo</h3><p>Decoración para compartir las fiestas.</p></div>
+<div class="cat"><div class="cat-icon">☀️</div><h3>Temporada de verano</h3><p>Todo para disfrutar los días de sol.</p></div>
+<div class="cat"><div class="cat-icon">🎭</div><h3>Disfraces y accesorios</h3><p>Sumá diversión y color a cualquier evento.</p></div>
+<div class="cat"><div class="cat-icon">🎊</div><h3>Fiestas y eventos</h3><p>Detalles para que cada celebración sea única.</p></div>
+</div></section>
+<section><div class="feature"><div><h2>¡Que empiece la fiesta!</h2><p>Estamos preparando nuestro catálogo online. Muy pronto vas a poder descubrir productos, consultar precios y armar tu pedido desde acá.</p></div><a class="pill" href="#contacto">Contactar al local</a></div></section>
+<section id="local"><div class="section-head"><div class="kicker">Encontranos</div><h2>Pasá por Cotillón Multifest</h2><p>Te esperamos en nuestro local.</p></div><div class="info-grid"><div class="info"><h3>📍 Dirección</h3><p>De la Tradición 527<br>Ituzaingó, Buenos Aires</p><p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=De+la+Tradicion+527+Ituzaingo+Buenos+Aires">Ver ubicación en Google Maps ↗</a></p></div><div class="info"><h3>🕒 Horarios</h3><p>Lunes a sábado</p><p>9:00 a 13:00 hs<br>16:00 a 20:00 hs</p><p style="font-size:12px">Los horarios pueden variar en feriados.</p></div></div></section>
+<section id="contacto"><div class="section-head"><div class="kicker">Seguinos</div><h2>Conectate con Multifest</h2><p>Enterate de novedades, productos y propuestas para tus fiestas.</p></div><div class="info" style="text-align:center"><h3>📸 Instagram</h3><p><a href="https://www.instagram.com/cotillon.multifest/" target="_blank" rel="noopener">@cotillon.multifest ↗</a></p><p style="font-size:12px">Próximamente sumaremos WhatsApp y compras online.</p></div></section>
+</main>
+<footer><div class="brand" style="justify-content:center">🎉 COTILLÓN MULTIFEST</div><p>Todo para que tu fiesta sea inolvidable.</p><p>© Cotillón Multifest</p></footer>
+<script>
+// Balloons continuously drift across the page; additional balloons are generated over time.
+const colors=[['#ff83bd','#e62e8b'],['#b99aff','#7138c8'],['#8af0e6','#14aeb1'],['#ffd18b','#ff8b2c']];
+function addBalloon(){const el=document.createElement('i');el.className='balloon';const c=colors[Math.floor(Math.random()*colors.length)];el.style.background=`radial-gradient(circle at 30% 25%,#fff8,transparent 24%),linear-gradient(120deg,${c[0]},${c[1]})`;el.style.left=(Math.random()*95)+'vw';el.style.top='105vh';el.style.width=(38+Math.random()*34)+'px';el.style.height=(50+Math.random()*42)+'px';el.style.animationDuration=(10+Math.random()*9)+'s';el.style.animationName='rise';document.body.appendChild(el);setTimeout(()=>el.remove(),21000)}
+const style=document.createElement('style');style.textContent='@keyframes rise{0%{transform:translate3d(0,0,0) rotate(-8deg);opacity:0}10%{opacity:.78}50%{transform:translate3d(35px,-65vh,0) rotate(9deg)}100%{transform:translate3d(-20px,-125vh,0) rotate(-5deg);opacity:0}}';document.head.appendChild(style);
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(addBalloon,2600)}
+</script>
+</body></html>
