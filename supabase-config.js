@@ -1,5 +1,5 @@
 // Configuración pública de Supabase para Cotillón Multifest.
-// Pegá aquí Project URL y anon/public key de tu proyecto.
-// Nunca pongas la service_role key ni contraseñas en este archivo.
-window.MULTIFEST_SUPABASE_URL = "TU_PROYECTO_SUPABASE_URL";
-window.MULTIFEST_SUPABASE_ANON_KEY = "TU_SUPABASE_ANON_PUBLIC_KEY";
+// La publishable key está diseñada para usarse en el navegador.
+// Nunca pongas aquí contraseñas ni claves secret/service_role.
+window.MULTIFEST_SUPABASE_URL = "https://sqtkjmloxugvgydmkyqk.supabase.co";
+window.MULTIFEST_SUPABASE_ANON_KEY = "sb_publishable_3JcL6R9OcFNmt0FsaBZ32A_TwgVOctP";
