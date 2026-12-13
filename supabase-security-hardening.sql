@@ -8,6 +8,12 @@
 
 begin;
 
+-- Permisos mínimos para el catálogo público y el administrador.
+alter table public.products enable row level security;
+revoke all on table public.products from anon, authenticated;
+grant select on table public.products to anon, authenticated;
+grant insert, update, delete on table public.products to authenticated;
+
 drop policy if exists "Authenticated can manage products" on public.products;
 drop policy if exists "Multifest admin manages products" on public.products;
 create policy "Multifest admin manages products"
